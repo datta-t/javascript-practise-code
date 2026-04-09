@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiple event listiner</title>
+</head>
+<body>
+    <!-- Task 10: Multiple Event Listeners
+Add two click event listeners on the same button.
+One should change text, another should change color. -->
+
+<button id="multiBtn">click Me</button>
+
+<script>
+    let btn= document.getElementById("multiBtn");
+
+    btn.addEventListener("click",function(){
+        btn.innerText="Text Changed";
+    });
+    btn.addEventListener("click",function(){
+        btn.style.backgroundColor="green";
+    });
+</script>
+
+</body>
+</html>

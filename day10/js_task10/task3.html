@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Button Click Text Change</title>
+</head>
+<body>
+    <!-- Task 3: Button Click Text Change
+Create a paragraph with text “Hello” and a button.
+When the button is clicked, change the text to “Welcome Student”. -->
+
+<P id="para">hello</P>
+<button onclick="changetext()">click here to change text</button>
+
+<script>
+    function changetext(){
+        document.getElementById("para").innerText="Welcome student";
+    }
+</script>
+</body>
+</html>

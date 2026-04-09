@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function in js</title>
+</head>
+<body>
+    <script>
+        // function decelration
+        function sayhello() {
+            console.log("haello datta");
+        }
+        sayhello();
+
+        //function exppression
+        let kavya =   function(){
+            console.log("this is function expression ");
+        }
+        kavya();
+
+        //parameter and return
+        function add (a,b){
+            return a+b;
+        }
+        console.log(add(5,10));
+
+        //arrow function
+        let sqaure =(n) =>n*n;
+        console.log(sqaure(5));
+
+        //call back function
+        function callme(){
+            console.log("this is call me function");
+        }
+        function mainfunction(cb){
+            console.log("main kam kar raha hau");
+            cb();
+        }
+         mainfunction(callme);
+
+         //example 2 call back function
+         function first(work){
+            console.log("this is first function ");
+            work();
+
+         }
+         function second(){
+            console.log("this is secong function");
+         }
+         first(second);
+
+         //string function
+
+         //length
+         let name="datta";
+         console.log(name.length);
+
+         //charAt()
+         console.log(name.charAt(2));
+
+         //charCodeAt()
+         console.log(name.charCodeAt(2));
+
+         //slice
+         console.log(name.slice(0,4)); //datt
+
+         //toUppercase()
+         console.log(name.toUpperCase());
+
+         //math function
+         console.log(Math.round(2.4))
+
+         //Math.floor() .it take niche ki vailue
+         console.log(Math.floor(2.9));
+
+         //Math.ceil() . it take higher value
+         console.log(Math.ceil(2.2));
+
+         //Math.random()  . ot take random value
+         console.log(Math.random(1.2));
+        
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>async-await-in -js</title>
+</head>
+<body>
+    <script>
+        function getchai(){
+            return new promises((resolve) => {
+                setTimeout(()=>{
+                    resolve("chai ready hai sir lijiye");
+                },10000);
+            });
+        }
+        async function drinkchai(){
+            console.log("chai order ki");
+
+            let chai = await getchai();
+            console.log(chai);
+        }
+    </script>
+</body>
+</html>

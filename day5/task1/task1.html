@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>simple callback message</title>
+</head>
+
+<body>
+    <script>
+        //         <!-- Task 1: Simple Callback Message
+
+        // Create a function greetUser that accepts a callback.
+        // The callback should print "Welcome User". -->
+        // function greetUser(callback){
+        //       callback();
+
+        // }
+        // function callback(){
+        //        console.log("welcome user");
+
+        // }
+        // greetUser(callback);
+
+
+        //         Task 2: Print After Work
+
+        // Create a function doWork that prints "Work in progress"
+        // After that, call a callback function that prints "Work completed".
+
+
+        // function doWork(cb) {
+
+        //     console.log("work in progress");
+        //     cb();
+
+        // }
+        // function callback() {
+        //     console.log("work completed");
+
+        // }
+        // doWork(callback);
+
+
+        //         Task 3: Callback with Name                                  
+      // Create a function printName that accepts a name and a callback.
+      // The callback should print "Hello <name>".    
+        
+        // function printName(name,callback){
+        //        callback(name);
+        // }
+        // printName("Datta",function (name){
+        //           console.log("hello"+name);
+        // });
+               
+//         Task 4: Add Two Numbers (Callback)
+// Create a function calculate that takes two numbers and a callback.
+// The callback should return the sum of the two numbers.
+// let a;
+// let b;
+// function calculate( a,b,callback){
+//        return  callback(a,b);
+
+// }
+// function sum(x,y){
+//     return x+y;
+       
+       
+// }
+// const result = calculate(5, 3, sum);
+// console.log(result);
+
+
+
+// Task 5: Multiply Using Callback
+// Create a function multiplyNumbers that takes two numbers and a callback.
+// The callback should print the multiplication result.
+// function multiplyNumbers(a,b,callback){
+//     return callback(a,b);
+
+// }
+// function multiplication(x,y){
+//     return x*y;
+// }
+// const result=multiplyNumbers(5,4,multiplication);
+// console.log(result);
+
+
+// Task 6: Login Simulation
+// Create a function loginUser that prints "Logging in..."
+// After login, call a callback that prints "Login Successful".
+// function loginUser(cb){
+//     console.log("Logging in...");
+//     cb();
+// }
+// function callback(){
+//     console.log("login succesful");
+// }
+// loginUser(callback);
+
+
+
+
+//  Task 7: Washing Machine Logic
+// Create a function washClothes that prints "Washing clothes"
+// After washing, call a callback that prints "Drying clothes".
+// function washClothes(cb){
+//     console.log("washing clothes");
+//     cb();
+// }
+// function washing(){
+//     console.log("Drying clothes");
+// }
+// washClothes(washing);
+
+
+// Task 8: Calculator with Callback
+// Create a function calculator that takes two numbers and a callback.
+// Use callback functions for add and subtract.
+// function calculator(a,b,callback){
+//     return callback(a,b);
+// }
+// function add(x,y){
+//     return x+y;
+    
+// }
+// function sub(x,y){
+//   return x-y;
+// }
+// const result=calculator(5,4,add);
+// console.log(result);
+
+// const subresult=calculator(12,23,sub);
+// console.log(subresult); 
+
+
+// Task 9: Order Food
+// Create a function orderFood that prints "Food is being prepared"
+// After preparation, call a callback that prints "Food is ready".
+// function orderFood(cb){
+//     console.log("food is being prepared");
+//     cb();
+// }
+// function preparation(){
+//     console.log("Food is Ready");
+// }
+// orderFood(preparation);
+
+
+// Task 10: Arrow Function Callback
+// Create a function processData that accepts a callback written as an arrow function.
+// The callback should print "Data processed successfully".
+function processData(cb){
+     cb();
+}
+processData(() =>{
+    console.log("Data processed successfully");
+})
+
+
+
+
+
+    </script>
+</body>
+
+</html>

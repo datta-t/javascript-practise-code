@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input handling in js</title>
+</head>
+<body>
+    <form>
+        <input type="text" id="name">
+        <button onclick="showName()">click</button>
+    </form>
+    <p id="text">hello world</p>
+    <button onclick="chnageText()">click Me</button>
+
+   <script>
+     function showName(){
+        let name = document.getElementById("name").value;
+        alert(name);
+     }
+     
+     function chnageText(){
+        document.getElementById("text").innerText="your text is changed";
+     }
+   </script>
+
+
+</body>
+</html>

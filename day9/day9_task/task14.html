@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>submit Button Enable/disable</title>
+</head>
+<body>
+    
+<!-- Task 14: Submit Button Enable/Disable
+Disable submit button by default.
+Enable it only when checkbox is checked. -->
+
+<input type="checkbox" id="agree"> I agree
+<br>
+<button id="submitBtn" disabled>Submit</button>
+
+<script>
+    document.getElementById("agree").addEventListener("change",function(){
+        document.getElementById("submitBtn").disabled= !this.checked;
+    });
+</script>
+
+</body>
+</html>

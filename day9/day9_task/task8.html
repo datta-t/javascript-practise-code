@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>confirm Before deleted</title>
+</head>
+<body>
+    <!-- Task 8: Confirm Before Delete
+Create a delete button.
+On click, show confirm box.
+If user clicks OK → show "Deleted"
+Else → show "Cancelled" -->
+
+<button id="deleteBtn">Delete</button>
+<p id="deletemsg"></p>
+
+<script>
+    document.getElementById("deleteBtn").addEventListener("click" ,function(){
+            let result =confirm("are you sure!")
+            document.getElementById("deletemsg").innerText =
+            result ? "deleted" : "cancelled";
+    })
+</script>
+
+</body>
+</html>

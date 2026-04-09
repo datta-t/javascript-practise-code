@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>loops in js</title>
+</head>
+<body>
+    <script>
+        //for loop
+        for (let i = 0; i < +5; i++) {
+           console.log("attedance taken"+i);
+            
+        }
+
+        //while loop
+        let bus= false;
+        while(bus === false){
+            console.log("bus ka wait kar raha hau");
+            bus =true;
+        }
+
+        //do while loop
+        let door=true;
+        do{
+            console.log("dook knock");
+        }
+        while(false);
+
+        //for...of loop this is for fetching array list items
+        let bag= ["book","pen","bottle"];
+        for(let item of bag){
+            console.log(item);
+        }
+
+        //for...in loop
+        let form={
+            name:"datta",
+            age:22,
+            city:"delhi"
+    
+        }
+        for(let field in form){
+            console.log(field);
+        }
+
+        //continue (skip karne ka karti hai)
+        for(let j=0; j<=20; j++){
+            if(j==14){
+                continue;
+            }
+            document.write(j);
+        }
+
+    </script>
+
+</body>
+</html>

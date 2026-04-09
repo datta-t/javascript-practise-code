@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual Image Slider with Arrows</title>
+</head>
+<body>
+    <!-- Task 6: Manual Image Slider with Arrows
+Create a full-width image slider with left and right arrow buttons to navigate images manually. -->
+
+    <h2 style="text-align: center;">Manual Image Slider with Arrows</h2>
+    <div id="slider" style="position: relative; width: 600px; margin: auto;">
+        <img id="slideImage" src="./images/img1.jpg" alt="Slider Image" style="width: 100%;">
+        <button id="prevBtn" style="position: absolute; top: 50%; left: 0; transform: translateY(-50%);">❮</button>
+        <button id="nextBtn" style="position: absolute; top: 50%; right: 0; transform: translateY(-50%);">❯</button>
+    </div>
+
+    <script>
+        const images = [
+            "./images/img1.jpg",
+            "./images/img2.jpg",
+            "./images/img3.jpg",
+            "./images/img4.jpg"
+        ];
+        let currentIndex = 0;
+        const slideImage = document.getElementById("slideImage");
+        const prevBtn = document.getElementById("prevBtn");
+        const nextBtn = document.getElementById("nextBtn");
+
+        function updateImage() {
+            slideImage.src = images[currentIndex];
+        }
+
+        prevBtn.addEventListener("click", () => {
+            currentIndex = (currentIndex - 1 + images.length) % images.length;
+            updateImage();
+        });
+
+        nextBtn.addEventListener("click", () => {
+            currentIndex = (currentIndex + 1) % images.length;
+            updateImage();
+        });
+    </script>
+</body>
+</html>

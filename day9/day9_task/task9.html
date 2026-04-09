@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prompt Based Greeting</title>
+</head>
+<body>
+    <!-- Task 9: Prompt Based Greeting
+Create a button.
+On click, ask user name using prompt and display greeting message. -->
+ 
+<button id="btn">Greet Me</button>
+<p id="greetmsg"></p>
+
+<script>
+    document.getElementById("btn").addEventListener("click",function(){
+        let name=prompt("Enter your name");
+        if(name){
+            document.getElementById("greetmsg").innerText=
+            "welcome,  " +name ;
+        }
+    })
+</script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Task 5: Password Length Validation
+Create a password input field.
+The password must have at least 8 characters.
+Show a warning message if the length is less than 8. -->
+
+<input type="password" id="pass" placeholder="enter password">
+<button onclick="validate()">submit</button>
+<script>
+    function validate(){
+        pass=document.getElementById("pass").value;
+        if(pass.length < 8){
+              alert("enter the password with at least 8 character");
+        }
+        else{
+            alert("your password is successfully submited");
+        }
+    }
+</script>
+</body>
+</html>

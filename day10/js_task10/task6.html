@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Task 6: Capital Letter Validation
+Create a password input field.
+Check that the first letter of the password is capital.
+Show an error message if it is not capital -->
+
+<input type="password" id="pass" placeholder="enter password">
+<button onclick="validate()">submit</button>
+<script>
+    function validate(){
+        pass=document.getElementById("pass").value;
+        if(pass[0] != pass[0].toUpperCase()){
+              alert("First letter must be Capital");
+        }
+        else{
+            alert("your password is successfully submited");
+        }
+    }
+</script>
+</body>
+</html>

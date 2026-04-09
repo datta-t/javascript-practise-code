@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Task 9: OTP Resend Timer
+Design an OTP resend feature where:
+The Resend OTP button is disabled for 30 seconds
+A countdown is shown to the user -->
+
+    <h2 style="text-align: center;">OTP Resend Timer</h2>
+    <div style="text-align: center; margin-top: 50px;">
+        <button id="resendBtn" disabled>Resend OTP</button>
+        <p id="countdownText">You can resend OTP in 30 seconds</p>
+    </div>
+
+    <script>
+        const resendBtn = document.getElementById("resendBtn");
+        const countdownText = document.getElementById("countdownText");
+        let countdown = 30;
+        let countdownInterval;
+
+        function startCountdown() {
+            resendBtn.disabled = true;
+            countdownText.textContent = `You can resend OTP in ${countdown} seconds`;
+
+            countdownInterval = setInterval(() => {
+                countdown--;
+                countdownText.textContent = `You can resend OTP in ${countdown} seconds`;
+
+                if (countdown <= 0) {
+                    clearInterval(countdownInterval);
+                    resendBtn.disabled = false;
+                    countdownText.textContent = "You can now resend OTP.";
+                    countdown = 30; // Reset countdown for next time
+                }
+            }, 1000);
+        }
+
+        resendBtn.addEventListener("click", () => {
+            startCountdown();
+            // Here you would also add the logic to actually resend the OTP
+        });
+
+        // Start the initial countdown when the page loads
+        startCountdown();
+    </script>
+
+</body>
+</html>

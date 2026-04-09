@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom task</title>
+</head>
+<body>
+    <!-- Task 7
+Create two buttons: Add and Remove.
+Add button should add a paragraph.
+Remove button should remove the paragraph. -->
+<button onclick="Add()">Add button</button>
+<button onclick="Remove()">Remove button</button>
+<div id="task7"></div>
+
+ <!-- Task 8 -->
+  <div id="task8">
+    <p>First paragraph</p>
+    <p>Second paragraph</p>
+  </div>
+  <button onclick="task8()">Task 8 Button</button>
+  <hr>
+
+  <!-- Task 9 -->
+  <p>Para A</p>
+  <p>Para B</p>
+  <p>Para C</p>
+  <button onclick="task9()">Task 9 Button</button>
+  <hr>
+
+  <!-- Task 10 -->
+  <p id="task10">Button clicked 0 times</p>
+  <button onclick="task10()">Task 10 Button</button>
+
+  <!-- Task 8
+Create a div with two paragraphs inside it.
+Using DOM traversing, change the text of the second paragraph.
+
+Task 9
+Create three paragraphs.
+Using querySelectorAll, change the background color of all paragraphs.
+
+Task 10
+Create a paragraph and a button.
+Each time the button is clicked, update the paragraph text to show:
+“Button clicked X times” (X should increase on every click). -->
+
+
+      
+
+</body>
+<script>
+    function Add(){
+         let p=document.createElement("p");
+         p.textContent="add a paragraph";
+         document.getElementById("task7").appendChild(p);
+        
+    }
+   function removePara() {
+      if (newPara) newPara.remove();
+    }
+
+     // Task 8
+    function task8() {
+      let div = document.getElementById("task8");
+      div.children[1].textContent = "Second paragraph changed";
+    }
+
+    // Task 9
+    function task9() {
+      let paras = document.querySelectorAll("p");
+      paras.forEach(p => {
+        p.style.backgroundColor = "yellow";
+      });
+    }
+
+    // Task 10
+    let count = 0;
+    function task10() {
+      count++;
+      document.getElementById("task10").textContent =
+        "Button clicked " + count + " times";
+    }
+
+
+
+</script>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prevent Default Form Submission</title>
+  </head>
+  <body>
+    <!-- Task 2: Prevent Default Form Submission
+Create a form that does not reload the page when submitted.
+Use event.preventDefault() and show a message “Form submission stopped”. -->
+
+    <h2>Form submission control</h2>
+    <form id="myform">
+      <label>Enter Your Name :</label> <br />
+      <input type="text" id="name" placeholder="Enter your Name" required />
+      <br />
+      <br />
+      <label>Enter Your Email:</label> <br />
+      <input type="email" id="Email" placeholder="email dalo" required />
+      <br />
+      <br />
+
+      <button type="submit">submit</button>
+    </form>
+    <p id="message"></p>
+
+    <script>
+      document
+        .getElementById("myform")
+        .addEventListener("submit", function (event) {
+          event.preventDefault(); //stop page reload
+          document.getElementById("message").innerText =
+            "Form submission stopped";
+        });
+    </script>
+  </body>
+</html>

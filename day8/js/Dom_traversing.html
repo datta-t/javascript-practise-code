@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom traversing</title>
+</head>
+
+<body>
+    <!--suppose there is a family .parent have two child bhai & bhan (sibling)-->
+    <div id="parent">
+        <p>child 1</p> <!--first sibling-->
+        <p>child 2</p> <!--second sibling-->
+    </div>
+    <script>
+
+        //paraent child se mil rahe hai
+        let parent = document.getElementById("parent");
+        console.log(parent.children);
+        console.log(parent.firstElementChild);
+        console.log(parent.lastElementChild);
+
+        //child parent se mil rahe hai
+        console.log(parent.children[0].parentElement);
+
+        //sibling se milna
+        console.log(parent.children[0].nextElementSibling)
+        console.log(parent.children[1].previousElementSibling)
+    </script>
+</body>
+
+</html>

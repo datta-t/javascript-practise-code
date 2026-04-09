@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mobile number validation</title>
+  </head>
+  <body>
+    <form>
+      <input type="number" id-="mobile" />
+      <button onclick="checkmobile()">submit</button>
+    </form>
+    <script>
+      function checkmobile() {
+        let mob = document.getElementById("mobile").value;
+        if (mob.length != 10) {
+          alert("mobile number must be 10 digit");
+        } else {
+          alert("your mobile number submitted successfully");
+        }
+      }
+    </script>
+  </body>
+</html>

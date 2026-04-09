@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Complete Registration Form</title>
+</head>
+
+<body>
+    <!-- Task 8: Complete Registration Form
+Create a registration form with:
+Name
+Mobile
+Password
+Apply all validations:
+Name cannot be empty
+Mobile must be 10 digits
+Password must be at least 8 characters and start with a capital letter -->
+    <h2>Registration Form</h2>
+<form onsubmit="return validateform()">
+    <label>NAME:</label>
+    <input type="text" id="name" placeholder="Enter name" /><br />
+
+    <label>Mobile:</label>
+    <input type="tel" id="mob" placeholder="Enter mobile number" /><br />
+
+    <label>Password:</label>
+    <input type="password" id="pass" placeholder="Enter password" /><br />
+
+    <button type="submit">Register</button>
+</form>
+
+<script>
+    
+function validateform() {
+    var name = document.getElementById("name").value;
+    var mobile = document.getElementById("mob").value;
+    var password = document.getElementById("pass").value;
+
+    if (name === "") {
+        alert("Name is required");
+        return false;
+    }
+
+    if (!/^\d{10}$/.test(mobile)) {
+        alert("Mobile number must be exactly 10 digits");
+        return false;
+    }
+
+    // ✅ PASSWORD VALIDATION (FIXED)
+    if (!/^[A-Z].{7,}$/.test(password)) {
+        alert("Password must be at least 8 characters and start with a capital letter");
+        return false;
+    }
+
+    alert("Form submitted successfully!");
+    return true;
+}
+</script>
+
+</body>
+
+</html>

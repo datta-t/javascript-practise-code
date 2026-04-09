@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Remove_in_js_element</title>
+</head>
+<body>
+    <script>
+         // remove element 
+        let p = document.createElement("p")
+        p.innerText = "hello everyone this is paragraph"
+        document.body.appendChild(p)
+        p.remove()
+
+        // button creation
+        let btn = document.createElement("button")
+        btn.innerText = "click me"
+        document.body.appendChild(btn)
+        btn.remove()
+
+        // button creation
+        let h = document.createElement("h1")
+        h.innerText = "welcome to heading 1"
+        document.body.appendChild(h)
+        h.remove()
+    </script>
+</body>
+</html>

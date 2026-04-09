@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto + Manual Slider</title>
+</head>
+<body>
+    <!-- Task 7: Auto + Manual Slider
+Enhance the slider so that:
+Images change automatically every 4 seconds
+User interaction pauses the auto sliding -->
+
+    <h2 style="text-align: center;">Auto + Manual Slider</h2>
+    <div id="slider" style="position: relative; width: 600px; margin: auto;">
+        <img id="slideImage" src="./images/img1.jpg" alt="Slider Image" style="width: 100%;">
+        <button id="prevBtn" style="position: absolute; top: 50%; left: 0; transform: translateY(-50%);">❮</button>
+        <button id="nextBtn" style="position: absolute; top: 50%; right: 0; transform: translateY(-50%);">❯</button>
+    </div>
+
+    <script>
+        const images = [
+            "./images/img1.jpg",
+            "./images/img2.jpg",
+            "./images/img3.jpg",
+            "./images/img4.jpg"
+        ];
+        let currentIndex = 0;
+        const slideImage = document.getElementById("slideImage");
+        const prevBtn = document.getElementById("prevBtn"); 
+        const nextBtn = document.getElementById("nextBtn");
+
+        let autoSlideInterval;
+
+        function updateImage() {
+            slideImage.src = images[currentIndex];
+        }
+
+        function startAutoSlide() {
+            autoSlideInterval = setInterval(() => {
+                currentIndex = (currentIndex + 1) % images.length;
+                updateImage();
+            }, 4000); // Change image every 4 seconds
+        }
+
+        function stopAutoSlide() {
+            clearInterval(autoSlideInterval);
+        }
+
+        prevBtn.addEventListener("click", () => {
+            currentIndex = (currentIndex - 1 + images.length) % images.length;
+            updateImage();
+            stopAutoSlide(); // Pause auto sliding on user interaction
+            startAutoSlide(); // Restart auto sliding after interaction
+        });
+
+        nextBtn.addEventListener("click", () => {
+            currentIndex = (currentIndex + 1) % images.length;
+            updateImage();
+            stopAutoSlide(); // Pause auto sliding on user interaction
+            startAutoSlide(); // Restart auto sliding after interaction
+        });
+
+        startAutoSlide(); // Start the automatic sliding
+    </script>
+
+</body>
+</html>

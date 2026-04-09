@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object +function</title>
+</head>
+<body>
+    <script>
+        let person={
+            name:"amit",
+            age:25,
+            city:"nagpur",
+            greeting: function(){
+                console.log("hello,my name is"+this.name);//this means current object
+            }
+        }
+        person.greeting();
+    </script>
+</body>
+</html>

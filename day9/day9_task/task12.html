@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mouse Position Tracker</title>
+</head>
+<body>
+    <!-- Task 12: Mouse Position Tracker
+Create a div.
+Display mouse X and Y coordinates on mouse move. -->
+
+<div id="Tracker" style="height: 150px; border: 1px solid black;"></div>
+<p id="pos"></p>
+<script>
+    document.getElementById("Tracker").addEventListener("mousemove",function(e){
+        document.getElementById("pos").innerText=
+        "x: "+ e.offsetX + " , Y: "+e.offsetY;
+    })
+</script>
+</body>
+</html>

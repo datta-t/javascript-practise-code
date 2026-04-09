@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>prevent default in js</title>
+</head>
+<body>
+    <form id="myform">
+        <input type="text" required />
+        <button type="submit">submit</button>
+
+    </form>
+    <script>
+        let form =document.getElementById("myform");
+
+        form.addEventListener("submit",function(e){
+            e.preventDefault();
+            console.log("form submission rok diya");
+        })
+    </script>
+</body>
+</html>

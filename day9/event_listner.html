@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event listner</title>
+</head>
+<body>
+    <button id="btn">click Me</button>
+
+    <script>
+        // btn.onclick =function() {
+        //     alert("apne button click kar dii");
+        // }
+        // btn.addEventListener("click",function(){
+        //     alert("button click ho gya");
+        // })
+
+        // btn.onclick = function(){
+        //     console.log("first work");
+        // }
+        // btn.onclick = function(){
+        //     console.log("second work");
+        // }
+         
+         btn.addEventListener("click", function(){
+            console.log("mera first work");
+       });
+       btn.addEventListener("click", function(){
+            console.log("mera second work");
+       });
+       btn.removeEventListener("click", function(){
+            console.log("mera third work");
+       });
+       btn.removeEventListener("click", function(){
+            console.log("mera fourth work");
+       });
+
+
+    </script>
+    
+</body>
+</html>

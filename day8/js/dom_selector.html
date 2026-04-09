@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom selector</title>
+</head>
+<body>
+    <h1 id="title">Hello world this is dom selectors tutorial</h1>
+    <p class="text">this is paragraph A</p>
+    <p class="text">this is paragraph B</p>
+    <p>this is tag1</p>
+    <p>this is tag2</p>
+    <h1 class="para">this is heading1</h1>
+    <h2 class="para">this is heading2</h2>
+    <h3 class="para">this is heading3</h3>
+    <span class="testing">this is span element 1</span>
+    <span class="testing">this is span element 2</span>
+    <span class="testing">this is span element 3</span>
+    <span class="testing">this is span element 4</span>
+    
+    <script>
+        //id selector
+        let ele=document.getElementById("title");
+
+        //css manuplation usimg DOm
+        ele.style.color="red";
+        ele.style.background="purple";
+        ele.style.font="20px";
+        console.log(ele);
+
+        //class selector
+        let eles=document.getElementsByClassName("text");
+        eles[0].style.color="blue";
+        eles[1].style.color="red";
+        console.log(eles);
+
+        //Tag selector
+        let elee=document.getElementsByTagName("p");
+        console.log(elee);
+
+        //query selector
+        let para=document.querySelector(".para");
+        console.log(para);
+
+        //query selector all
+        let paeas=document.querySelectorAll(".testing");
+        console.log(paeas);
+    </script>
+</html>

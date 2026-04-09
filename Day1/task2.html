@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>innerHTML Examples</title>
+</head>
+<body>
+
+  
+
+  <!-- ===== Example 1: change simple text ===== -->
+   <p id="text">hello</p>
+   <script>
+    document.getElementById("text").innerHTML ="hello, world";
+   </script>
+   <hr>
+
+
+  
+
+  <!--Example 2-->
+  <p id="para">
+    <script>
+        document.getElementById("para").innerHTML="this is a <b> bold </b> word and this is <i>italic</i>";
+    </script>
+  </p>
+    
+  
+  <hr>
+
+
+
+
+  
+
+
+  <!-- Example 3: change heading-->
+  <h1 id="heading">old heading</h1>
+
+  <script>
+    document.getElementById("heading").innerHTML="New Heading Text";
+ </script>
+
+  <hr>
+
+  <!--Example 4-->
+  <div id="box">Original content</div>
+  <script>
+    document.getElementById("box").innerHTML="<h2>Title</h2> <p>this is content was added using innerhtml. </p>";
+  </script>
+
+
+<hr>
+  <!-- ===== Example 5: Create a list dynamically ===== -->
+  <div id="list"></div>
+
+  <script>
+    document.getElementById("list").innerHTML = `
+      <ul>
+        <li>Apple</li>
+        <li>Banana</li>
+        <li>Orange</li>
+      </ul>
+    `;
+  </script> 
+
+  
+
+
+  </script>
+ 
+</body>
+</html>

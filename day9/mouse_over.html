@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mouseover event</title>
+</head>
+<body>
+    <img src="https://t4.ftcdn.net/jpg/09/74/83/29/360_F_974832933_QMaFwLPcBIYmlUEFXm87WxaPmfjJV82l.jpg" id="para1" onmouseover="fun1()" onmouseout="fun2()" alt="">
+    <script>
+        let ele = document.getElementById("para1");
+
+         function fun1(){
+            ele.style.height = "300px";
+        }
+         function fun2(){
+            ele.style.height = "200px";
+        }
+    </script>
+
+<P id="para">mouse paragrph pe lavo</P>
+<Script>
+    para.onmouseover= function(){
+        para.innerText="mouse upar aaya";
+    }
+    para.onmouseout=function(){
+        para.innerText="mouse hat gaya";
+    }
+</Script>
+    
+
+</body>
+</html>

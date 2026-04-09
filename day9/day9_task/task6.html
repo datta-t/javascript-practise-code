@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Submission Alert</title>
+    
+</form>
+</head>
+<body>
+    <!-- Task 6: Form Submission Alert
+Create a form with name input.
+On submit, prevent page reload and show an alert with entered name. -->
+<form id="nameForm">
+    <input type="text" id="name" placeholder="eneter the name" >
+ <button type="submit">submit</button>
+</form>
+
+<script>
+    document.getElementById("nameForm").addEventListener("submit",function(e){
+        e.preventDefault();
+        alert("hello"+ document.getElementById("name").value)
+    })
+</script>
+</body>
+</html>

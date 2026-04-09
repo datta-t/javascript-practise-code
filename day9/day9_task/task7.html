@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Task 7: Dropdown Selection Display
+Create a dropdown with 3 cities.
+Show selected city below using change event. -->
+<select id="cityselect">
+    <option value="">select City</option>
+    <option >Pune</option>
+    <option >Mumbai</option>
+    <option >Nagpur</option>
+</select>
+
+<p id="cityresult"></p>
+
+<script>
+    document.getElementById("cityselect").addEventListener("change",function(){
+       // document.getElementById("cityresult").innerText="Selected City" + this.value;
+       alert("city is changed");
+    })
+</script>
+
+</body>
+</html>

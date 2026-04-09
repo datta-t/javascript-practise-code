@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>array in js</title>
+</head>
+<body>
+    <script>
+        //array decalration
+        let bag=['pencil','pen','pencil','shopner','rubber'];
+        bag[3];
+        //indexing checking
+        console.log(bag[3]);
+
+        //push()  last me element add karana
+        let cart=['apple','banana','peru','papyi'];
+        cart.push('mango');
+        console.log(cart);
+
+        //pop()  last se element remove karata hai
+        let shop=['mobile','tab','iphone','laptop','pc']
+        shop.pop();
+        console.log(shop);
+
+        //unshift:- starting se element add kkarana
+        let shopping=['soap','cloth','shirt','pen'];
+        shopping.unshift('pencil');
+        console.log(shopping);
+
+        //shift ;- starting se element remove karana
+        let shoppings=['soap','cloth','shirt','pen'];
+        shoppings.shift();
+        console.log(shoppings);
+
+        //slice
+        let bags=['pencil','pen','pencil','shopner','rubber'];
+        let copybag=bags.slice(1,4);
+        console.log(copybag);
+        console.log(bags);
+
+        //splice
+        let items=['vscode','editor','codeblock','textetor','inteeligle','gemini','metaAi'];
+        let copyitems=items.splice(1,2);
+        console.log(items);
+        console.log(copyitems);
+    </script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Task 9: Clear Form on Page Load
+When the page loads, automatically clear all input fields using JavaScript. -->
+    <form>
+        <label>Name:</label>
+        <input type="text" id="name" placeholder="Enter your name"><br>
+
+        <label>Mobile:</label>
+        <input type="tel" id="mob" placeholder="Enter your mobile number"><br>
+
+        <label>Password:</label>
+        <input type="password" id="pass" placeholder="Enter your password"><br>
+  
+        <button type="submit">Submit</button>
+    </form>
+
+    <script>
+        window.onload = function() {
+            document.getElementById("name").value = "";
+            document.getElementById("mob").value = "";
+            document.getElementById("pass").value = "";
+        };
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Key Press Detection</title>
+</head>
+<body>
+    <!-- Task 11: Key Press Detection
+Create an input.
+Display which key is pressed using event object. -->
+
+<input type="text" id="keyinput" placeholder="Type something">
+<p id="keymsg"></p>
+
+<script>
+    document.getElementById("keyinput").addEventListener("keydown",function(e){
+        document.getElementById("keymsg").innerText=
+        "Key pressed: " +e.key;
+    });
+</script>
+
+
+</body>
+</html>

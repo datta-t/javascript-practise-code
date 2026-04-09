@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            width: 150px;
+            height: 100px;
+            background-color: rgb(162, 170, 189);  
+            margin: 10px 0;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Task 3: Mouse Over Message
+Display the message "Mouse is inside" when mouse enters a div and
+"Mouse is outside" when mouse leaves. -->
+    <div id="hoverbox" class="box"></div>
+    <p id="hoverMsg"></p>
+
+</body>
+<script>
+    //task3
+
+
+
+//    const hoverBox = document.getElementById("hoverbox");
+// const hoverMsg = document.getElementById("hoverMsg");
+// hoverBox.addEventListener("onmouseover", () => hoverMsg.textContent = "Mouse is inside");
+// hoverBox.addEventListener("onmouseout", () => hoverMsg.textContent = "Mouse is outside");
+
+
+hoverBox.addEventListener("mouseover", () => {
+  hoverMsg.textContent = "Mouse is inside";
+});
+
+hoverBox.addEventListener("mouseout", () => {
+  hoverMsg.textContent = "Mouse is outside";
+});
+
+</script>
+
+</html>

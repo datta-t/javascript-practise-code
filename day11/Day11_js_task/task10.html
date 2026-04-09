@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banner Slider for Homepage</title>
+</head>
+<body>
+    <!-- Task 10: Banner Slider for Homepage
+Develop a professional homepage banner slider that:
+Is responsive
+Uses arrows for navigation
+Includes smooth transition animation -->
+    <h2 style="text-align: center;">Homepage Banner Slider</h2>
+    <div id="bannerSlider" style="position: relative; width: 80%; margin: auto; overflow: hidden; border: 1px solid #ccc; border-radius: 10px;">
+        <div id="slidesContainer" style="display: flex; transition: transform 0.5s ease-in-out;">
+            <img src="./images/img1.jpg" alt="Banner 1" style="width: 100%; flex-shrink: 0;">
+            <img src="./images/img2.jpg" alt="Banner 2" style="width: 100%; flex-shrink: 0;">
+            <img src="./images/img3.jpg" alt="Banner 3" style="width: 100%; flex-shrink: 0;">
+        </div>
+        <button id="prevBannerBtn" style="position: absolute; top: 50%; left: 10px; transform: translateY(-50%); background-color: rgba(0,0,0,0.5); color: white; border: none; padding: 10px; border-radius: 50%;">❮</button>
+        <button id="nextBannerBtn" style="position: absolute; top: 50%; right: 10px; transform: translateY(-50%); background-color: rgba(0,0,0,0.5); color: white; border: none; padding: 10px; border-radius: 50%;">❯</button>
+    </div>
+
+    <script>
+        const slidesContainer = document.getElementById("slidesContainer");
+        const prevBannerBtn = document.getElementById("prevBannerBtn");
+        const nextBannerBtn = document.getElementById("nextBannerBtn");
+        const totalBanners = slidesContainer.children.length;
+        let currentBannerIndex = 0;
+
+        function updateBannerPosition() {
+            const offset = -currentBannerIndex * 100;
+            slidesContainer.style.transform = `translateX(${offset}%)`;
+        }
+
+        prevBannerBtn.addEventListener("click", () => {
+            currentBannerIndex = (currentBannerIndex - 1 + totalBanners) % totalBanners;
+            updateBannerPosition();
+        });
+        nextBannerBtn.addEventListener("click", () => {
+            currentBannerIndex = (currentBannerIndex + 1) % totalBanners;
+            updateBannerPosition();
+        });
+    </script>
+</body>
+</html>

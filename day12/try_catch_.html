@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>try and catch in js</title>
+</head>
+<body>
+    <script>
+        // //for payment success
+        // async function payment(){
+        //     try{
+        //         let msg = await Promise.resolve("payment success");
+        //         console.log(msg);
+        //     }
+        //     catch(error){
+        //         console.log(error);
+        //     }
+        // }
+        // payment();
+
+        // for payment error
+        async function paymentError(){
+            try{
+                let msg = await Promise.reject("payment failed");
+                console.log(msg);
+            }
+            catch(error){
+                console.log("error:", error);
+            }
+        }
+        paymentError();
+    </script>
+</body>
+</html>

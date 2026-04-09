@@ -1,0 +1,59 @@
+<!-- Task 3: Digital Stopwatch
+Build a stopwatch that:
+Starts counting seconds using setInterval()
+Has Start and Stop buttons using clearInterval() -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Stopwatch</title>
+</head>
+<body>
+    <h2>Digital Stopwatch</h2>
+    <div class="stopwatch">
+        <h1 id="display">00:00:00</h1>
+
+        <div class="button">
+            <button onclick="startStopwatch()">Start</button>
+            <button onclick="stopStopwatch()">Stop</button>
+            <button onclick="resetStopwatch()">Reset</button>
+        </div>
+    
+    </div>
+    <script>
+        let seconds=0;
+        let minutes=0;
+        let hours=0;
+        let timer=null;
+
+        function startStopwatch(){
+            if (timer!==null)  return;
+
+            timer=setInterval(() => {
+                seconds++;
+                if(seconds==60){
+                    seconds=0;
+                    minutes++;
+                    if(minutes==60){
+                        minutes=0;
+                        hours++;
+                    }
+                }
+                let sec=seconds < 10 ? "0" + seconds : seconds;
+                let min=minutes < 10 ? "0" + minutes : minutes;
+                let hr=hours < 10 ? "0" + hours : hours;
+
+                document.getElementById("display").innerText= hr + ":" + min + ":" + sec;
+
+            },1000);
+               
+
+
+
+            
+        }
+            </script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All dom taskj</title>
+</head>
+<body>
+    <!-- Task 1
+Create a paragraph with text “Hello DOM”.
+Add a button.
+When the button is clicked, change the paragraph text to “Welcome to DOM”. -->
+<P id="1">hello Dom</P>
+<button onclick="task1()">Task 1 button</button>
+
+<!-- Task 2
+Create a paragraph and a button.
+When the button is clicked, change the text color of the paragraph to red.
+ -->
+<p id="2">hello datta</p>
+<button onclick="task2()">Task 2 button</button>
+
+<!-- Task 3
+Create two paragraphs with the same class name.
+Using JavaScript, change the text of both paragraphs. -->
+<p class="para">hello world</p>
+<p class="para">hello datta</p>
+
+<!-- Task 4
+Create a list (ul with li).
+When a button is clicked, change the text of the first list item. -->
+<ul>
+    <li id="firstItem">Item 1</li>
+    <li>Item 2</li>
+  </ul>
+  <button onclick="task4()">Task 4 Button</button>
+  <hr>
+
+  <!-- Task 5
+  Create a button.
+When the button is clicked, add a new paragraph with text “New Paragraph Added”. -->
+<button  onclick="task5()">Task 5 button</button>
+<hr>
+    <!-- //task6
+//     Create a paragraph and a button.
+// When the button is clicked, remove the paragraph from the page. -->
+<button onclick="task6()">Task 6 button</button>
+
+</body>
+<script>
+    //task 1
+    function task1(){
+        document.getElementById("1").textContent="Welcome to DOM";
+    }
+    //task2
+    function task2(){
+        document.getElementById("2").style.color="red";
+    }
+    //task3
+    let ele=document.getElementsByClassName("para")
+    para.textContent="text changed";
+
+    //task4
+     // Task 4
+    function task4() {
+      document.getElementById("firstItem").textContent = "First item changed";
+    }
+
+    
+  //task5
+    function task5() {
+        let p = document.createElement("p");
+        p.textContent ="New paragrph added";
+          document.body.appendChild(p);
+    }
+
+    //task6
+    function task6(){
+        let p=document.createElement("p");
+        p.innerText="para is created"
+        document.body.appendChild(p)
+        p.remove();
+    }
+
+
+
+
+
+</script>
+</html>

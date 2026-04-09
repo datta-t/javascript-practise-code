@@ -1,0 +1,30 @@
+<!-- Task 4: Countdown Timer
+Create a countdown timer from 10 to 0 that updates every second and displays “Time’s Up” at the end -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contdown Timer</title>
+</head>
+<body>
+    <h2>Countdown Timer</h2>
+    <div id="countdownDisplay">10</div>
+
+    <script>
+        let countdownNumber = 10;
+        const displayElement = document.getElementById("countdownDisplay");
+
+        const countdownInterval = setInterval(() => {
+            countdownNumber--;
+            if (countdownNumber >= 0) {
+                displayElement.innerText = countdownNumber;
+            } 
+            if (countdownNumber === 0) {
+                clearInterval(countdownInterval);
+                displayElement.innerText = "Time's Up!";
+            }
+        }, 1000); // Update every second
+    </script>
+</body>
+</html>

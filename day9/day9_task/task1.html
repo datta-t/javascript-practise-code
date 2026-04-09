@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            width: 150px;
+            height: 100px;
+            background-color: rgb(162, 170, 189);
+            margin: 10px 0;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Button Click Text Toggle
+Create a button.
+On click, toggle the text between "Hello" and "Welcome". -->
+    <button id="tooglebtn" onclick="fun()">click here</button>
+
+    <!-- Task 2: Double Click Color Change
+Create a box.
+On double click, change its background color. -->
+    <h2>this is task two</h2>
+    <div id="dbbox" class="box"></div>
+
+    
+
+   
+
+</body>
+<script>
+    //task1
+    let ele = document.getElementById("tooglebtn");
+    ele.addEventListener("click", function fun() {
+        ele.textContent = ele.textContent === "Hello" ? "Welcome" : "Hello";
+    })
+
+    //task2
+    let eles = document.getElementById("dbbox");
+    eles.addEventListener("dblclick", function () {
+        this.style.backgroundColor = "skyblue";
+    })
+
+    
+</script>
+</script>
+
+</script>
+
+</html>

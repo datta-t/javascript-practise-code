@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>password length validation</title>
+</head>
+<body>
+    <!-- Task 13: Password Length Validation
+Create password input.
+On keyup, show message:
+"Weak" if length < 6
+"Strong" if length ≥ 6 -->
+
+<input type="password" id="pass" placeholder="Enter the password">
+<p id="passMsg"></p>
+<script>
+    document.getElementById("pass").addEventListener("keyup",function(){
+        let msg=this.value.length < 6 ? "weak" : "strong";
+        document.getElementById("passMsg").innerText=msg;
+    });
+
+    
+</script>
+
+
+
+
+</body>
+</html>

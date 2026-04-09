@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Task 15: One-Time Welcome Alert
+Show welcome alert only once on button click
+(remove event listener after first click). -->
+
+<button id="welcomeBtn">click me</button>
+
+<script>
+    function showWelcome(){
+        alert("welcome!");
+        document.getElementById("welcomeBtn")
+        .removeEventListener("click",showWelcome);
+    }
+    document.getElementById("welcomeBtn").addEventListener("click",showWelcome);
+
+</script>
+</body>
+</html>

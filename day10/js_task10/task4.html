@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- Task 4: Mobile Number Length Validation
+Create a mobile number input field.
+Check that the mobile number is exactly 10 digits.
+Show an error message if it is not valid. -->
+    <label>Enter mobile Number</label>
+    <input type="number" id="mobile" placeholder="enter your phone Number" />
+    <button onclick="checkmobile()">submit</button>
+    <script>
+      function checkmobile() {
+        let mob = document.getElementById("mobile").value;
+        if (mob.length != 10) {
+          alert("eneter the proper number");
+        } else {
+          alert("your mobile number is submotted successfully");
+        }
+      }
+    </script>
+  </body>
+</html>

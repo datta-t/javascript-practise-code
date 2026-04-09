@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form validation</title>
+</head>
+<body>
+    <form>
+        <input type="text" id="name">
+        <button onclick="check()">Submit</button>
+    </form>
+    <script>
+        function check(){
+            let name=document.getElementById("name").value;
+
+            if(name==""){
+                alert("please fill name it is compilsary")
+            }
+            else{
+                alert("form submit ho gaya");
+            }
+        }
+    </script>
+</body>
+</body>
+</html>

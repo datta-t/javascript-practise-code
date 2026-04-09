@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Indicator</title>
+</head>
+<body>
+    <!-- Task 7: Password Strength Indicator
+
+Create a password field with a strength indicator:
+Less than 6 characters → Weak
+6–7 characters → Medium
+8 or more characters → Strong
+Display the result below the input field. -->
+
+<label>password</label>
+<input type="password" id="pass" onkeyup="checkstrength()" placeholder="Enter Strong password">
+
+<p id="strength"></p>
+<button >submit</button>
+<script>
+    function checkstrength(){
+        function checkstrength(){
+            let password = document.getElementById("password").value;
+            let strengthText = document.getElementById("strength");
+
+            if(password.length < 6){
+                strengthText.innerText = "weak password";
+                strengthText.style.color = "red";
+
+            }
+            else if(password.length < 8){
+                strengthText.innerText ="meadium password";
+                strengthText.style.color = "orange";
+
+            }
+            else{
+                strengthText.innerText ="strong password";
+                strengthText.style.color = "green";
+
+            }
+        }
+
+    
+    }
+</script>
+
+
+
+</body>
+</html>

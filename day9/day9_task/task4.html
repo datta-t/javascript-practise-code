@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Task 4: Keyboard Typing Counter
+        Create an input field.
+Show the number of characters typed using keyup event. -->
+
+<input type="text" id="charInput" placeholder="enetr the name">
+<p>character typed : <span id="charcount"> 0</span></p>
+<script>
+    const charInput=document.getElementById("charInput");
+      charInput.addEventListener("keyup",()=>{
+        document.getElementById("charcount").textContent=charInput.value.length;
+      });
+</script>
+
+</body>
+</html>

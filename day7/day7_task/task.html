@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task on object</title>
+</head>
+<body>
+    <script>
+//         Task 1
+// Create a student object with properties: name, age, course, city.
+ let student={
+    name:"datta",
+    age:21,
+    course:"web development",
+    city:"pune"
+
+
+ };
+//  Task 2
+// Print the student’s name and course using dot notation.
+console.log(student.name);
+ console.log(student.course);
+
+//  Task 3
+// Print the student’s city using bracket notation.
+ console.log(student["city"]);
+
+//  Task 4
+// Create an employee object with id, name, department, and salary.
+let employee={
+    id:123,
+    name:"ram",
+    department:"developement",
+    salary:"12000"
+};
+// task 5
+// Use a for...in loop to print all keys and values of the employee object.
+for(let x in employee){
+    console.log(x,employee[x]);
+}
+// Task 6
+// Use Object.keys() to get all keys from the employee object.
+console.log(Object.keys(employee));
+
+//Task 7
+// Use Object.values() to get all values from the employee object.
+console.log(Object.values(employee));
+
+//Task 8
+// Use Object.entries() and print each key and value separately.
+console.log(Object.entries(employee));
+
+// ask 9
+// Add a new property experience to the employee object.
+employee.experience="2year";
+console.log(Object.keys(employee));
+
+//Task 10
+//Update the employee’s salary and print the updated object.
+employee.salary=20000;
+console.log(employee.salary);
+
+    </script>
+</body>
+</html>

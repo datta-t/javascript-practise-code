@@ -1,0 +1,36 @@
+<!-- Task 5: Auto Image Slider
+Develop an image slider that automatically changes images every 3 seconds using setInterval(). -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto Image Slider</title>
+</head>
+<body>
+    <h2>Auto Image Slider</h2>
+    <div id="slider">
+        <img id="slideImage" src="./" alt="Slider Image">
+    </div>
+
+    <script>
+        const images = [
+            "https://via.placeholder.com/600x400?text=Image+1",
+            "https://via.placeholder.com/600x400?text=Image+2",
+            "https://via.placeholder.com/600x400?text=Image+3",
+            "https://via.placeholder.com/600x400?text=Image+4"
+            
+            
+        ];
+        let currentIndex = 0;
+        const slideImage = document.getElementById("slideImage");
+
+        function changeSlide() {
+            currentIndex = (currentIndex + 1) % images.length;
+            slideImage.src = images[currentIndex];
+        }
+
+        setInterval(changeSlide, 3000); // Change image every 3 seconds
+    </script>
+</body>
+</html>

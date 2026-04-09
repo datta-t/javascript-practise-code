@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>object in js</title>
+</head>
+<body>
+    <script>
+        //object literial
+        let student={
+            name:"datta",
+            age:21,
+            class:"BCA",
+            city:"pune"
+
+
+        };
+        //object data accessing using .(dot)operator
+        console.log(student.name);
+        console.log(student.age);
+
+        //object data accessing using [](bract)operator
+        console.log(student["city"]);
+
+        //object data access using for....in loop
+        let employee={
+            empname:"ram",
+            empid:123,
+            department:"development",
+            salary:15000
+        };
+        for(let key in employee){
+            console.log(key,employee[key]);
+        }
+        //object.keys accessing only object keys
+        console.log(Object.keys(employee));
+
+        //Object.values accessing only object values
+        console.log(Object.values(employee));
+
+        //Object.entries accessing both key+value
+        console.log(Object.entries(employee));
+    </script>
+</body>
+</html>

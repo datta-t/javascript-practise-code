@@ -1,0 +1,56 @@
+<!-- Task 2: Auto Logout Timer
+Implement an auto-logout message that appears after 10 seconds of user inactivity. -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Auto Logout Timer</title>
+    
+  </head>
+
+  <body>
+    <!DOCTYPE html>
+    <html lang="en">
+      <head>
+        <meta charset="UTF-8" />
+        <title>Auto Logout Timer</title>
+        <link rel="stylesheet" href="style.css" />
+      </head>
+
+      <body>
+        <h2>Auto Logout Demo</h2>
+        <p>Stay active or you will be logged out in 10 seconds.</p>
+
+        <div id="logoutMessage" class="hidden">
+          ⏰ You have been logged out due to inactivity!
+        </div>
+      </body>
+    </html>
+
+    <script>
+      let logoutTimer;
+
+      // function to start timer
+      function startLogoutTimer() {
+        logoutTimer = setTimeout(() => {
+          document.getElementById("logoutMessage").classList.remove("hidden");
+        }, 10000); // 10 seconds
+      }
+
+      // function to reset timer on activity
+      function resetTimer() {
+        clearTimeout(logoutTimer);
+        startLogoutTimer();
+      }
+
+      // detect user activity
+      window.onload = startLogoutTimer;
+
+      document.addEventListener("mousemove", resetTimer);
+      document.addEventListener("keydown", resetTimer);
+      document.addEventListener("click", resetTimer);
+      document.addEventListener("scroll", resetTimer);
+    </script>
+  </body>
+</html>

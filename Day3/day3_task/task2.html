@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //problem 6
+        let number = prompt("Enter your number:");
+        if (number %2 ==0){
+            document.write("number is even");
+        }
+        else{
+            document.write(" number even odd ");
+            document.write("<br>");
+        }
+
+        //problem 7
+        let grade=78;
+        if(grade >= 90){
+            console.log("Grade A");
+
+        }
+        else if(grade >= 75){
+            console.log("Grade B");
+        }
+        else if(grade >= 50){
+            console.log("Grade c");
+        }
+        else{
+            console.log("fail");
+        }
+
+        //problem 8
+        let age = prompt("enter your age :");
+        let vaild_id=true;
+        if(age >= 18){
+            if(vaild_id == true){
+                document.write("you are elligble to driving license");
+            }
+        }
+
+        //problem 9
+        let day_num=3;
+
+        switch (day_num){
+
+            case 1:
+             console.log("monday");
+             break;
+             
+             case 2 :
+             console.log("thuesday");
+             break; 
+             
+              case 3 :
+             console.log("wensday");
+             break; 
+
+              case 4 :
+             console.log("thrusday");
+             break; 
+
+              case 5 :
+             console.log ("firday");
+             break; 
+
+              case 6 :
+             console.log("saturday");
+             break; 
+
+             default:
+                console.log("sunday");
+                break;
+        }
+
+        //problem 10;
+        let order= prompt("enter youre order");
+
+        switch(order){
+            case "pizza" :
+                console.log("pizza order is confrmed");
+                break;
+
+            case "burger" :
+                console.log("burger order is confirmed")  
+                break;  
+                
+            case "vadpav" :
+                console.log("vadpav order is confirmed") 
+                break;
+                
+             case "coeefe":
+                console.log("coeefe order is confired"); 
+                break;  
+        }
+
+        //problem 11
+        let vote_age=prompt("enter your age");
+        if(vote_age>=18){
+            console.log("your are elligble to vote");
+        }
+        else{
+            console.log("your are not elligble for vote");
+        }
+
+        //problem 12
+        let marks=prompt("enter the student marks");
+        switch(marks/10){
+            case 10:case 9:
+                console.log("grade A");
+
+                 case 8:case 7:
+                console.log("grade B");
+
+                 case 6:case 5:
+                console.log("grade c");
+
+                 default:
+                console.log("fail");
+        }
+
+        
+
+
+    </script>
+</body>
+</html>
